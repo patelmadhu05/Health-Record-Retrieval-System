@@ -1,0 +1,20 @@
+{
+  "record_id": "REC_003",
+  "patient_address": "0xBobJonesPatientAddress999",
+  "patient_name": "Bob Jones",
+  "data_type": "LAB_REPORT",
+  "lab_metadata": {
+    "laboratory_address": "0x89205A3A3b2A6A238A4B85E1eCaE8A9e22C02db",
+    "requesting_physician": "0x5B38Da6a701c568545dCfcB03FcB875f56beddC4",
+    "panel_name": "Comprehensive Metabolic & Lipid Panel",
+    "findings": {
+      "fasting_blood_glucose_mg_dl": 96.0,
+      "total_cholesterol_mg_dl": 185.0,
+      "hdl_cholesterol_mg_dl": 54.0,
+      "ldl_cholesterol_mg_dl": 111.0,
+      "triglycerides_mg_dl": 100.0,
+      "creatinine_mg_dl": 0.92
+    },
+    "interpretation": "All biochemical parameters fall within standard healthy ranges. Re-evaluate in 12 months."
+  }
+}

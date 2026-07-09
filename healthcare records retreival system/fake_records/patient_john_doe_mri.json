@@ -1,0 +1,15 @@
+{
+  "record_id": "REC_001",
+  "patient_address": "0xAb8483F64d9C6d1EcF9b849Ae677dD3315835cb2",
+  "patient_name": "John Doe",
+  "data_type": "MRI_SCAN",
+  "clinical_metadata": {
+    "referring_physician": "0x5B38Da6a701c568545dCfcB03FcB875f56beddC4",
+    "facility": "Metropolitan Medical Center",
+    "examination_date": "2026-06-28",
+    "clinical_indication": "Acute right lower quadrant abdominal pain, fever, leukocytosis.",
+    "findings": "The appendix is dilated to 9 mm in outer diameter with surrounding fluid and fat stranding. No evidence of free air or abscess formation.",
+    "impression": "Acute acute appendicitis without perforation.",
+    "imaging_vault_url": "s3://secure-clinical-imaging-vault/mri_append appendix_991823.dcm"
+  }
+}

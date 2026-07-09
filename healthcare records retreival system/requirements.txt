@@ -1,0 +1,4 @@
+scikit-learn
+pycryptodome
+matplotlib
+numpy

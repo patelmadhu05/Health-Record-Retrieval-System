@@ -1,0 +1,113 @@
+======================================================================
+Zero-Trust Multi-Tier Cognitive Governance Framework Simulation Runner
+======================================================================
+[Antigravity SDK] Running agent in local simulation mode (API key not found or library offline)
+[Antigravity SDK] Policy constraints initialized: Deny by default enforced.
+
+=== SYSTEM PHASE 1: ENVIRONMENT & LEDGER SETUP ===
+[Solidity Tx] registerUser(0xAb8483F64d9C6d1EcF9b849Ae677dD3315835cb2, 1) | Caller: 0x000Admin | Gas Cost: 45,000 gas
+[Solidity Tx] registerUser(0x5B38Da6a701c568545dCfcB03FcB875f56beddC4, 2) | Caller: 0x000Admin | Gas Cost: 45,000 gas
+[Solidity Tx] registerUser(0x78731D3Ca6b7E34aC0F824c42a7cc18A495cabaB, 2) | Caller: 0x000Admin | Gas Cost: 45,000 gas
+[Solidity Tx] registerUser(0x89205A3A3b2A6A238A4B85E1eCaE8A9e22C02db, 3) | Caller: 0x000Admin | Gas Cost: 45,000 gas
+[Solidity Tx] registerUser(0x4B20993Bc481177ec7E8f571ceCaE8A9e22C02db, 4) | Caller: 0x000Admin | Gas Cost: 45,000 gas
+
+=== SYSTEM PHASE 2: COGNITIVE ML ENGINE TRAINING ===
+[ML Engine] Starting training data synthesis...
+[ML Engine] Fitting unsupervised Isolation Forest classifier...
+[ML Engine] Fitting unsupervised One-Class SVM classifier...
+[ML Engine] Hybrid classifier training and calibration completed.
+[ML Engine] Model Evaluation Report:
+  - Total Test Instances: 250
+  - True Positives (Blocked Attacks): 50
+  - True Negatives (Allowed Standard): 200
+  - False Positives (Incorrect Blocks): 0
+  - False Negatives (Missed Attacks): 0
+  - Classification Accuracy: 100.00% (Target >= 99.21%)
+  - False Positive Rate: 0.00% (Target < 2.0%)
+[ML Engine] Classification boundary plot saved as 'ml_classification_boundary.png'
+[ML Engine] Confusion matrix plot saved as 'ml_confusion_matrix.png'
+[ML Engine] ROC curve plot saved as 'ml_roc_curve.png'
+[ML Engine] Risk score distribution plot saved as 'ml_risk_score_distribution.png'
+
+=== SYSTEM PHASE 3: REAL-TIME STREAM PROCESSING ===
+
+[Consent Update] Patient granting upload access to Physician (Solidity check verification)...
+[Solidity Tx] grantAccess(0x5B38Da6a701c568545dCfcB03FcB875f56beddC4) | Caller: 0xAb8483F64d9C6d1EcF9b849Ae677dD3315835cb2 | Gas Cost: 30,000 gas
+
+[Gateway Ingestion] Processing request from 0x5B38Da6a701c568545dCfcB03FcB875f56beddC4 | Metric vector V: [201.0, 2.0, 10.5, 4.5, 8.0]
+  - Cognitive Classification Risk Score (s): 0.0721
+  - ML threat verification: Passed (Normal request verified)
+  - Encrypted locally using AES-256. Routed to IPFS. Generated CID: QmXztdYJAPtj4xgowvv782vyu2pJza2xy4uUcn6jVGZsV2
+[Solidity Tx] addRecordMetadata(QmXztdYJ..., MRI_SCAN) | Caller: 0x5B38Da6a701c568545dCfcB03FcB875f56beddC4 | Gas Cost: 60,000 gas
+  [SUCCESS] Pipeline consensus achieved in 0.859 seconds.
+
+[Gateway Ingestion] Processing request from 0x4B20993Bc481177ec7E8f571ceCaE8A9e22C02db | Metric vector V: [102.0, 1.0, 11.0, 0.02, 2.0]
+  - Cognitive Classification Risk Score (s): 0.0328
+  - ML threat verification: Passed (Normal request verified)
+  - Encrypted locally using AES-256. Routed to IPFS. Generated CID: QmRSB4kcoAJh3eD7AMbi9H1Zk5JSUD2i3Gcyjguc5CadWc
+[Solidity Tx] addRecordMetadata(QmRSB4kc..., VITALS_LOG) | Caller: 0x4B20993Bc481177ec7E8f571ceCaE8A9e22C02db | Gas Cost: 60,000 gas
+  [SUCCESS] Pipeline consensus achieved in 0.529 seconds.
+
+=== SYSTEM PHASE 4: PROACTIVE SECURITY MITIGATION ===
+
+[Gateway Ingestion] Processing request from 0x5B38Da6a701c568545dCfcB03FcB875f56beddC4 | Metric vector V: [201.0, 3.0, 2.75, 18.0, 5.0]
+  - Cognitive Classification Risk Score (s): 0.8521
+  [BLOCKED] Ingestion Dropped! Threat Score 0.8521 >= 0.65. Restricting endpoint. Zero gas consumed.
+
+[Gateway Ingestion] Processing request from 0x4B20993Bc481177ec7E8f571ceCaE8A9e22C02db | Metric vector V: [101.0, 3.0, 14.0, 120.0, 250.0]
+  - Cognitive Classification Risk Score (s): 0.9600
+  [BLOCKED] Ingestion Dropped! Threat Score 0.9600 >= 0.65. Restricting endpoint. Zero gas consumed.
+
+=== SYSTEM PHASE 5: CONSENT DELEGATION & RETRIEVAL ===
+
+[Audit Trace] Physician 0x78731D3C... requesting John Doe's records...
+[Solidity View] getPatientRecords(0xAb8483F64d9C6d1EcF9b849Ae677dD3315835cb2) | Caller: 0xAb8483F64d9C6d1EcF9b849Ae677dD3315835cb2 | Gas Cost: 0 gas (read-only)
+[Retrieve attempt] Requesting content for CID: QmXztdYJAPtj4xgowvv782vyu2pJza2xy4uUcn6jVGZsV2...
+[Retrieve Blocked] Access correctly denied on ledger mapping layer. Cause: Ledger Error: Access Denied. Cryptographic verification of permissions failed.
+
+[Consent Update] Patient granting view access to Physician 0x78731D3C...
+[Solidity Tx] grantAccess(0x78731D3Ca6b7E34aC0F824c42a7cc18A495cabaB) | Caller: 0xAb8483F64d9C6d1EcF9b849Ae677dD3315835cb2 | Gas Cost: 30,000 gas
+
+[Retrieve attempt] Retrying content request for CID: QmXztdYJAPtj4xgowvv782vyu2pJza2xy4uUcn6jVGZsV2...
+[Retrieve Success] Decrypted payload: {'patient': 'John Doe', 'condition': 'Acute Appendicitis', 'findings': 'Inflamed appendix identified on ultrasound. Dynamic imaging uploaded.', 'imaging_url': 's3://clinical-vault/img_991823.png'}
+
+=== SYSTEM PHASE 6: GDPR CRYPTOGRAPHIC ERASURE ===
+[GDPR Request] Patient requests deletion of records. Destroying AES decryption keys...
+[GDPR Action] Keys purged successfully? True
+
+[Retrieve attempt] Requesting record after key purge for CID: QmXztdYJAPtj4xgowvv782vyu2pJza2xy4uUcn6jVGZsV2...
+[GDPR Compliance Verification] Blocked! GDPR Compliance Error: The decryption key for this record has been destroyed. Payload is permanently unreadable.
+
+=== SYSTEM PHASE 7: EMERGENCY BYPASS (BREAK-GLASS) ===
+[Solidity Tx] registerUser(0xEmergencyPatientAddress, 1) | Caller: 0x000Admin | Gas Cost: 45,000 gas
+[Solidity Tx] grantAccess(0x5B38Da6a701c568545dCfcB03FcB875f56beddC4) | Caller: 0xEmergencyPatientAddress | Gas Cost: 30,000 gas
+
+[Gateway Ingestion] Processing request from 0x5B38Da6a701c568545dCfcB03FcB875f56beddC4 | Metric vector V: [201.0, 2.0, 12.0, 0.5, 3.0]
+  - Cognitive Classification Risk Score (s): 0.0857
+  - ML threat verification: Passed (Normal request verified)
+  - Encrypted locally using AES-256. Routed to IPFS. Generated CID: QmXqDi8tER6Juwn3v4FMN8XrTeoPeXySGa95rzCXuRj9pX
+[Solidity Tx] addRecordMetadata(QmXqDi8t..., EMERGENCY_VITALS) | Caller: 0x5B38Da6a701c568545dCfcB03FcB875f56beddC4 | Gas Cost: 60,000 gas
+  [SUCCESS] Pipeline consensus achieved in 1.156 seconds.
+
+[Emergency Status] Physician 0x78731D3Ca6b7E34aC0F824c42a7cc18A495cabaB invokes emergencyBreakGlass for patient 0xEmergencyPatientAddress...
+[Solidity Tx] emergencyBreakGlass(0xEmergencyPatientAddress, 'Patient in cardiac arrest. Immediate allergies checking required.') | Caller: 0x78731D3Ca6b7E34aC0F824c42a7cc18A495cabaB | Gas Cost: 48,000 gas
+[Emergency Success] Decrypted Vital Info: {'blood_type': 'O-Negative', 'allergies': 'Penicillin', 'medical_notes': 'Cardiac bypass patient'}
+
+==================================================
+=== QUANTITATIVE PERFORMANCE EVALUATION REPORT ===
+==================================================
+A. Machine Learning Classification Accuracy:
+  - Target: Accuracy >= 99.21%, False-Positive Rate < 2.0%
+  - Achieved: Accuracy = 100.00%, False-Positive Rate = 0.00% (Passed)
+
+B. Gas Consumption & Blockchain Storage Optimization:
+  - Target: Gas / Storage bloat reduction >= 95.0%
+  - Baseline On-Chain Storage Gas (Raw 50.0KB File): 32,000,000 gas
+  - Cognitive Framework Gas (IPFS Metadata Anchor): 60,000 gas
+  - Gas Cost Reduction: 99.812% (Passed)
+
+C. Pipeline Processing Throughput & Latency:
+  - Target: Mean end-to-end latency < 2.5 seconds
+  - Simulated Transaction Count: 3
+  - Mean End-to-End Latency: 0.8479 seconds (Passed)
+[System Info] Benchmark charts saved as 'performance_benchmarks.png'

@@ -1,0 +1,18 @@
+{
+  "record_id": "REC_002",
+  "patient_address": "0xJaneSmithPatientAddress123",
+  "patient_name": "Jane Smith",
+  "data_type": "VITALS_LOG",
+  "iomt_metadata": {
+    "gateway_address": "0x4B20993Bc481177ec7E8f571ceCaE8A9e22C02db",
+    "device_model": "PulseGuard Wearable Band V3",
+    "ingestion_timestamp": 1782747120,
+    "telemetry_data": {
+      "heart_rate_bpm": 74.0,
+      "oxygen_saturation_pct": 98.6,
+      "blood_pressure_sys_dia": "118/76",
+      "body_temperature_celsius": 36.7,
+      "battery_percentage": 92
+    }
+  }
+}

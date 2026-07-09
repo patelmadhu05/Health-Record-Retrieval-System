@@ -1,0 +1,23 @@
+# Ignore OS artifacts
+__MACOSX/
+.DS_Store
+
+# Ignore Python environment and caches
+.venv/
+deps/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore generated runtime artifacts
+ipfs_node_cluster/
+*.log
+output.txt
+simulation_run_output.txt
+simulation_final.log
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.swp
